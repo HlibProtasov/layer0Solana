@@ -21,3 +21,5 @@ inherits = "release"
 [profile.fast.build-override]
 opt-level = 0
 codegen-units = 20
+
+[patch.crates-io]
